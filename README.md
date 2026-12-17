@@ -70,3 +70,7 @@ All SKUs in an order must share one purchase date. The loader rejects conflictin
 4. [Pool counts](analyze.py). Sum units across SKUs before dividing. Both output tables must reconcile with the eligible sales and return ledgers. Rows are keyed by observed sales, so a month or SKU with zero sales has no ratio and no row. The calendar column can exceed 100% and is included only to demonstrate the mismatch.
 
 The [tests](tests/test_cohorts.py) compare SQLite against a separate Python implementation at six cutoffs across four window sizes. They also check partial returns, leap day, sales mix changes, replayed events, bounds that tighten over time and byte-for-byte reproduction of the checked-in examples.
+
+## License
+
+[MIT](LICENSE) © 2026 Cecil Teran.
