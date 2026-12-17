@@ -1,0 +1,5 @@
+month,sku,sold,returned,open_units,still_returnable,calendar_returns,status,observed,upper,calendar_ratio
+2025-01,ALL,200,20,0,0,0,mature,0.100000,0.100000,0.000000
+2025-02,ALL,200,20,0,0,20,mature,0.100000,0.100000,0.100000
+2025-03,ALL,600,60,0,0,20,mature,0.100000,0.100000,0.033333
+2025-04,ALL,200,16,40,40,60,open,0.080000,0.280000,0.300000
